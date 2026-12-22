@@ -1,0 +1,17 @@
+{
+ "name": "wm_slotformer",
+ "group": "WM_A",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "not better than the reference",
+ "metric": "5-step roll-out pixel MSE",
+ "value": 0.0302,
+ "chance": 0.0299,
+ "first10_loss": 0.09337,
+ "last10_loss": 3e-05,
+ "gpu_h": 0.033,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-22 13:32",
+ "notes": "SlotFormer (Wu et al. 2023): slot-attention video AE + slot transformer dynamics, bouncing balls; 600 train / 64 test videos of 10 frames, 4 slots; the S loss rule is applied to the dynamics stage; 5000 steps; seed 777"
+}
